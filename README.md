@@ -43,7 +43,7 @@ Currently the following endpoints are being used where the _plannedWorkers_ is c
 | /departments    |
 | /product/{id}   |
 
->  [Elanzi API documentation](https://app.elanza.nl/rest-api/v1/documentation).
+>  [Elanza API documentation](https://api.elanza.nl).
 
 ## Getting started
 
